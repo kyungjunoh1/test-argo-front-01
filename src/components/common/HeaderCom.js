@@ -39,13 +39,13 @@ const HeaderCom = () => {
         <WrapBlock>
             <StyleHeader>
                 <StyleTitle>
-                    <Link to="/" className="link">탱이냥</Link>
+                    <Link to="/" className="link">냐옹이냥</Link>
                 </StyleTitle>
                 <StyleNav>
                     <ul className="menu">
-                        <li><Link to="/">사료</Link></li>
-                        <li><Link to="/">간식</Link></li>
-                        <li><Link to="/list">LIST</Link></li>
+                        <li><Link to="/">사료2</Link></li>
+                        <li><Link to="/">간식2</Link></li>
+                        <li><Link to="/list">LIST2</Link></li>
                     </ul>
                     <ul>
                         {isLoggedIn
